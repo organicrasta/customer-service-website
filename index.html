@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumen Private Client Service</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">L</span><span class="brand-name">lumen<span>.</span></span></div>
+      <div class="advisor-card">
+        <div class="eyebrow">Private client desk</div>
+        <div class="advisor-row"><div class="avatar avatar-dark">AR</div><div><strong>Alexandra Reed</strong><span>Lead relationship manager</span></div></div>
+        <div class="availability"><i></i> Available now <span>·</span> London</div>
+      </div>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <button class="nav-item active" data-view="overview"><span class="nav-icon">◈</span> Overview <b>4</b></button>
+        <button class="nav-item" data-view="clients"><span class="nav-icon">◌</span> Clients</button>
+        <button class="nav-item" data-view="requests"><span class="nav-icon">↗</span> Requests <b class="alert-count">3</b></button>
+        <button class="nav-item" data-view="calendar"><span class="nav-icon">□</span> Calendar</button>
+        <button class="nav-item" data-view="documents"><span class="nav-icon">▤</span> Documents</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="secure-note"><span class="lock">⌑</span><div><strong>Secure workspace</strong><span>End-to-end encrypted</span></div></div>
+        <button class="nav-item"><span class="nav-icon">⚙</span> Settings</button>
+        <div class="profile-row"><div class="avatar avatar-coral">AR</div><div><strong>Alexandra Reed</strong><span>Administrator</span></div><span class="more">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar"><div class="mobile-brand"><span class="brand-mark">L</span><span class="brand-name">lumen<span>.</span></span></div><div class="breadcrumb"><span>Workspace</span><b>/</b><strong>Overview</strong></div><div class="top-actions"><button class="icon-button" title="Search">⌕</button><button class="icon-button" title="Notifications"><span class="notification-dot"></span>♢</button><div class="top-avatar">AR</div></div></header>
+      <div class="content-wrap">
+        <section class="welcome-row"><div><div class="eyebrow coral-text">Thursday, 24 October 2024</div><h1>Good morning, Alexandra<span class="title-dot">.</span></h1><p class="subhead">Your client service desk at a glance.</p></div><button class="primary-button" id="newRequest"><span>＋</span> New request</button></section>
+
+        <section class="metric-grid" aria-label="Client service metrics">
+          <article class="metric-card metric-highlight"><div class="metric-top"><span>Assets under care</span><span class="metric-icon">↗</span></div><strong>$2.84B</strong><div class="metric-foot"><span class="trend-up">↑ 4.8%</span><span>vs. last quarter</span></div></article>
+          <article class="metric-card"><div class="metric-top"><span>Active clients</span><span class="metric-icon">◌</span></div><strong>128</strong><div class="metric-foot"><span class="neutral-trend">+6</span><span>this month</span></div></article>
+          <article class="metric-card"><div class="metric-top"><span>Avg. response time</span><span class="metric-icon">◷</span></div><strong>14<span class="unit">m</span></strong><div class="metric-foot"><span class="trend-up">↓ 18%</span><span>vs. last month</span></div></article>
+          <article class="metric-card metric-warm"><div class="metric-top"><span>Client satisfaction</span><span class="metric-icon">✦</span></div><strong>98<span class="unit">%</span></strong><div class="metric-foot"><span class="trend-up">↑ 2.1%</span><span>last 30 days</span></div></article>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="panel requests-panel"><div class="panel-heading"><div><div class="eyebrow">Needs attention</div><h2>Priority requests</h2></div><button class="text-button" id="viewAll">View all <span>→</span></button></div><div class="request-tabs"><button class="tab active" data-filter="all">All <span>4</span></button><button class="tab" data-filter="urgent">Urgent <span>2</span></button><button class="tab" data-filter="waiting">Waiting <span>1</span></button></div><div class="request-list" id="requestList">
+            <div class="request-row" data-type="urgent"><div class="status-dot red"></div><div class="request-main"><div class="request-title"><strong>Wire transfer approval</strong><span class="priority urgent">Urgent</span></div><p>Need approval for international transfer to UBS Zurich</p><div class="request-meta"><span class="mini-avatar green-avatar">JM</span> James Morrison <span>·</span> 8 min ago</div></div><button class="row-arrow" title="Open request">→</button></div>
+            <div class="request-row" data-type="urgent"><div class="status-dot red"></div><div class="request-main"><div class="request-title"><strong>Private aviation itinerary</strong><span class="priority urgent">Urgent</span></div><p>Confirm revised routing for Geneva departure</p><div class="request-meta"><span class="mini-avatar gold-avatar">EC</span> Eleanor Chen <span>·</span> 22 min ago</div></div><button class="row-arrow" title="Open request">→</button></div>
+            <div class="request-row" data-type="waiting"><div class="status-dot amber"></div><div class="request-main"><div class="request-title"><strong>Tax documentation review</strong><span class="priority waiting">Waiting</span></div><p>Family office has uploaded 4 documents for review</p><div class="request-meta"><span class="mini-avatar blue-avatar">RP</span> Rafael Pinto <span>·</span> 1 hr ago</div></div><button class="row-arrow" title="Open request">→</button></div>
+            <div class="request-row" data-type="normal"><div class="status-dot teal"></div><div class="request-main"><div class="request-title"><strong>Art insurance renewal</strong><span class="priority normal">In progress</span></div><p>Renewal terms ready for your final review</p><div class="request-meta"><span class="mini-avatar purple-avatar">SA</span> Sofia Alvarez <span>·</span> 3 hrs ago</div></div><button class="row-arrow" title="Open request">→</button></div>
+          </div></article>
+
+          <article class="panel client-panel"><div class="panel-heading"><div><div class="eyebrow">Client snapshot</div><h2>James Morrison</h2></div><button class="icon-button small" title="More options">•••</button></div><div class="client-identity"><div class="large-avatar">JM</div><div><strong>James Morrison</strong><span>London · Private office</span><span class="client-status"><i></i> Active client</span></div></div><div class="client-stats"><div><span>Portfolio value</span><strong>$486.2M</strong></div><div><span>Tenure</span><strong>12 years</strong></div></div><div class="client-divider"></div><div class="next-touch"><div><span class="eyebrow">Next touchpoint</span><strong>Quarterly strategy review</strong><span>Tomorrow, 10:30 AM · Video call</span></div><button class="calendar-icon" title="Open calendar">□</button></div><button class="outline-button" id="openProfile">View client profile <span>→</span></button></article>
+        </section>
+
+        <section class="lower-grid"><article class="panel activity-panel"><div class="panel-heading"><div><div class="eyebrow">Live feed</div><h2>Recent activity</h2></div><button class="text-button">See history <span>→</span></button></div><div class="activity-list"><div class="activity-row"><div class="activity-icon teal-icon">✓</div><div><strong>Request resolved</strong><p>Discretionary portfolio statement sent to <b>James Morrison</b></p></div><time>10:42</time></div><div class="activity-row"><div class="activity-icon coral-icon">↗</div><div><strong>New request received</strong><p><b>Eleanor Chen</b> added a private aviation request</p></div><time>10:18</time></div><div class="activity-row"><div class="activity-icon gold-icon">▤</div><div><strong>Document signed</strong><p>Art insurance renewal signed by <b>Sofia Alvarez</b></p></div><time>09:56</time></div></div></article><article class="panel coverage-panel"><div class="panel-heading"><div><div class="eyebrow">Your coverage</div><h2>Service performance</h2></div><span class="live-label"><i></i> Live</span></div><div class="coverage-score"><div class="score-ring"><strong>94</strong><span>/ 100</span></div><div><strong>Excellent</strong><p>Across all client touchpoints</p></div></div><div class="bar-group"><div><span>Response quality</span><strong>96%</strong></div><div class="bar"><i style="width:96%"></i></div><div><span>Resolution rate</span><strong>91%</strong></div><div class="bar"><i style="width:91%"></i></div></div></article></section>
+        <footer><span>© 2024 Lumen Private Client Service</span><span>Last synced just now <i></i></span></footer>
+      </div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop" id="modal"><div class="modal"><button class="modal-close" id="closeModal">×</button><div class="eyebrow coral-text">New client request</div><h2>How can we help?</h2><p>Route a priority request to the right specialist on your desk.</p><label>Request type<select><option>Transfer and liquidity</option><option>Travel and lifestyle</option><option>Documents and reporting</option><option>Investment strategy</option></select></label><label>Brief description<textarea placeholder="Add a few details..."></textarea></label><button class="primary-button" id="submitRequest">Create request <span>→</span></button></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
